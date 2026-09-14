@@ -18,301 +18,243 @@ public class CvDataService
         {
             Profile = new Profile
             {
-                FirstName = "Ana M",
-                LastName = "Gheorghe",
+                FirstName = "Martina",
+                LastName = "Halldin",
 
                 ProfessionalTitle =
-                    "Accounting | ERP Systems | Finance Systems | Process Improvement",
+                "Junior Cloud Developer | .NET | Azure | Docker",
 
                 SummaryEnglish = """
-                    Accountant with passion for ERP, Finance Systems,
-                    digital transformation, and process improvement.
-                    I enjoy bridging the gap between finance and technology
-                    by improving processes, supporting finance system
-                    implementations, and driving automation.
+                    Cloud Developer student with a background in Helpdesk coordination,
+                    where I developed strong skills in technical problem-solving and
+                    team coordination. I enjoy bridging the gap between technology and
+                    users and am currently focused on building robust cloud solutions
+                    in Azure using .NET and Docker. Through previous positions of trust,
+                    I am comfortable taking responsibility and communicating with many
+                    different stakeholders.
                     """,
 
                 SummarySwedish = """
-                    Redovisningsekonom med ett stort intresse för ERP,
-                    ekonomisystem, digital transformation och processutveckling.
-                    Jag trivs i gränslandet mellan ekonomi och teknik och
-                    drivs av att skapa smartare och effektivare arbetssätt.
+                    Cloud Developer-student med bakgrund som samordnare inom Helpdesk,
+                    där jag utvecklat en stark förmåga inom teknisk problemlösning och
+                    teamkoordinering. Jag trivs i gränslandet mellan teknik och användare
+                    och fokuserar nu på att bygga robusta molnlösningar i Azure med .NET
+                    och Docker. Genom tidigare förtroendeuppdrag är jag van vid att ta
+                    stort ansvar och kommunicera med många olika kontaktytor.
                     """,
 
                 Location = "Göteborg med omnejd",
 
-                Email = "Ana.M.Ghe@gmail.com",
+                Email = "martina.halldin@gmail.com",
 
                 LinkedInUrl =
-                    "https://www.linkedin.com/in/ana-maria-gheorghe-79764953/",
+                    "https://www.linkedin.com/in/martina-halldin-0ab056114/",
 
                 OpenToWork = true,
 
                 PreferredWorkMode =
                     "På plats, hybrid eller distans",
 
-                ProfileImageUrl = "images/ana-maria.png",
+                ProfileImageUrl = "images/martina-halldin.png",
                 IntroVideoUrl = null,
             },
 
             BeyondTheNumbers = new BeyondTheNumbersData
             {
-                Text = "Outside of finance and systems, I value curiosity, creativity and continuous learning.",
+                Text = """
+                    Outside of tech, I enjoy training, drawing and painting,
+                    spending time with friends, and board games. Creativity has
+                    always been an important part of who I am, whether I am solving
+                    a technical problem or starting a new project.
+                    """,
                 IsVisible = true
             },
 
             Experiences =
             [
                 new Experience
-                {
-                    JobTitle = "Financial Accountant",
-                    Company = "GPBM Nordic",
-                    Location = "Göteborg",
-                    WorkMode = "Hybrid",
+{
+    JobTitle = "Helpdesk Technician / Coordinator - IT",
+    Company = "Mölndals stad",
+    Location = "Mölndal",
+    WorkMode = "Hybrid",
 
-                    StartDate = new DateOnly(2026, 3, 1),
-                    EndDate = null,
-                    IsCurrent = true,
+    StartDate = new DateOnly(2015, 7, 1),
+    EndDate = null,
+    IsCurrent = true,
 
-                    Description =
-                        "Accounting role with a focus on finance operations, " +
-                        "ERP systems, international collaboration and process improvement.",
+    Description =
+        "Technical support role with experience in coordination, " +
+        "identity and access management, and incident handling.",
 
-                    Highlights =
-                    [
-                        "Accounts payable and accounts receivable",
-                        "General ledger accounting",
-                        "Bank and account reconciliations",
-                        "VAT reporting",
-                        "Intercompany transactions",
-                        "Month-end closing",
-                        "SAP S/4HANA",
-                        "International finance process mapping"
-                    ],
+    Highlights =
+    [
+        "Coordinated the daily work of the Helpdesk team during 2024–2025",
+        "Prioritized support cases and provided operational support to colleagues",
+        "Identity and Access Management",
+        "Administration of user permissions and consultant accounts",
+        "Troubleshooting and resolution of complex technical incidents",
+        "Worked across a broad range of systems and platforms"
+    ],
 
-                    SortOrder = 1
-                },
+    SortOrder = 1
+},
 
                 new Experience
-                {
-                    JobTitle = "Financial Accountant",
-                    Company = "Mentice",
-                    Location = "Göteborg",
-                    WorkMode = "Hybrid",
+{
+    JobTitle = "Switchboard Operator",
+    Company = "VGR Regionservice",
+    Location = "Göteborg / Kungälv",
+    WorkMode = "On-Site",
 
-                    StartDate = new DateOnly(2023, 4, 1),
-                    EndDate = new DateOnly(2025, 9, 1),
+    StartDate = new DateOnly(2008, 4, 1),
+    EndDate = new DateOnly(2015, 6, 30),
 
-                    Description =
-                        "Responsible for accounts payable and related balance " +
-                        "sheet accounts for Swedish and US entities.",
+    Description =
+        "Switchboard operator supporting hospitals and other units " +
+        "within Västra Götalandsregionen.",
 
-                    Highlights =
-                    [
-                        "Accounts payable",
-                        "Rillion One implementation",
-                        "Multi-currency bank reconciliations",
-                        "Foreign exchange adjustments",
-                        "Accruals and periodizations",
-                        "Month-end and year-end closing",
-                        "Financial reporting"
-                    ],
+    Highlights =
+    [
+        "Answered and routed calls for hospitals and other regional units",
+        "Handled medical alarms for Sahlgrenska University Hospital",
+        "Administrative work related to staff scheduling"
+    ],
 
-                    SortOrder = 2
-                },
+    SortOrder = 2
+},
 
                 new Experience
-                {
-                    JobTitle = "Ekonomihandläggare / Financial Systems Specialist",
-                    Company = "Mölndals stad",
-                    Location = "Mölndal",
-                    WorkMode = "Hybrid",
+{
+    JobTitle = "Care Assistant - Home Care",
+    Company = "Skövde kommun",
+    Location = "Skövde",
+    WorkMode = "On-Site",
 
-                    StartDate = new DateOnly(2018, 12, 1),
-                    EndDate = new DateOnly(2023, 4, 1),
+    StartDate = new DateOnly(2004, 6, 1),
+    EndDate = new DateOnly(2007, 12, 31),
 
-                    Description =
-                        "Finance systems and support with a focus on accounts " +
-                        "payable and later accounts receivable.",
+    Description =
+        "Care assistant within municipal home care services.",
 
-                    Highlights =
-                    [
-                        "Accounts payable",
-                        "Accounts receivable",
-                        "Payment processing",
-                        "Reminders and debt collection",
-                        "Proceedo implementation",
-                        "Financial systems support",
-                        "Digitalization of invoice processes"
-                    ],
+    Highlights =
+    [
+        "Medication distribution",
+        "Supported clients with daily household activities",
+        "Assisted with personal care and errands",
+        "Supervision and support of care recipients"
+    ],
 
-                    SortOrder = 3
-                },
+    SortOrder = 3
+}
 
-                new Experience
-                {
-                    JobTitle = "Ekonomiassistent / Financial Assistant",
-                    Company = "Jurek Rekrytering & Bemanning",
-                    Location = "Göteborg",
-
-                    StartDate = new DateOnly(2018, 1, 1),
-                    EndDate = new DateOnly(2018, 12, 1),
-
-                    Description =
-                        "Financial assistant with responsibility for accounts payable.",
-
-                    Highlights =
-                    [
-                        "End-to-end accounts payable",
-                        "Invoice and purchase order reconciliation",
-                        "Accounts receivable support",
-                        "Cost analysis"
-                    ],
-
-                    SortOrder = 4
-                },
-
-                new Experience
-                {
-                    JobTitle = "Ekonomiassistent / Financial Assistant",
-                    Company = "Amendo",
-                    Location = "Göteborg",
-
-                    StartDate = new DateOnly(2017, 1, 1),
-                    EndDate = new DateOnly(2017, 12, 1),
-
-                    Description =
-                        "Accounts payable and financial administration.",
-
-                    Highlights =
-                    [
-                        "Accounts payable",
-                        "Purchase order matching",
-                        "Account reconciliations",
-                        "Customer relations",
-                        "Proceedo implementation"
-                    ],
-
-                    SortOrder = 5
-                }
             ],
 
             Education =
             [
                 new Education
                 {
-                    School = "Affärshögskolan",
-                    Program = "Redovisningsekonom",
-                    StartYear = 2014,
-                    EndYear = 2016,
+                    School = "YH Campus Mölndal/YRGO",
+                    Program = "Cloud Developer",
+                    StartYear = 2025,
+                    EndYear = 2027,
                     SortOrder = 1
                 },
 
                 new Education
                 {
-                    School = "Affärshögskolan",
-                    Program = "Marknadsinriktad Företagsäljare",
-                    StartYear = 2010,
-                    EndYear = 2012,
+                    School = "Högskolan i Skövde",
+                    Program = "Industriell Ekonomi",
+                    StartYear = 2004,
+                    EndYear = 2007,
                     SortOrder = 2
                 }
             ],
 
             Skills =
-            [
-                new Skill
-                {
-                    Name = "Problemlösning",
-                    Category = "Core Skills",
-                    SortOrder = 1
-                },
-                new Skill
-                {
-                    Name = "Analytisk förmåga",
-                    Category = "Core Skills",
-                    SortOrder = 2
-                },
-                new Skill
-                {
-                    Name = "Kontoavstämning",
-                    Category = "Core Skills",
-                    SortOrder = 3
-                },
-                new Skill
-                {
-                    Name = "Process Improvement",
-                    Category = "Core Skills",
-                    SortOrder = 4
-                },
-                new Skill
-                {
-                    Name = "Digital Transformation",
-                    Category = "Core Skills",
-                    SortOrder = 5
-                },
+[
+    new Skill
+    {
+        Name = "C#",
+        Category = "Development",
+        SortOrder = 1
+    },
+    new Skill
+    {
+        Name = "ASP.NET",
+        Category = "Development",
+        SortOrder = 2
+    },
+    new Skill
+    {
+        Name = "Blazor",
+        Category = "Development",
+        SortOrder = 3
+    },
+    new Skill
+    {
+        Name = "Astro",
+        Category = "Development",
+        SortOrder = 4
+    },
 
-                new Skill
-                {
-                    Name = "SAP S/4HANA",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 1
-                },
-                new Skill
-                {
-                    Name = "Microsoft Dynamics 365 Business Central",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 2
-                },
-                new Skill
-                {
-                    Name = "IFS",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 3
-                },
-                new Skill
-                {
-                    Name = "Unit4 ERP (Agresso)",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 4
-                },
-                new Skill
-                {
-                    Name = "Infor M3 (Movex)",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 5
-                },
-                new Skill
-                {
-                    Name = "Fortnox",
-                    Category = "ERP & Financial Systems",
-                    SortOrder = 6
-                },
+    new Skill
+    {
+        Name = "Azure",
+        Category = "Cloud & DevOps",
+        SortOrder = 1
+    },
+    new Skill
+    {
+        Name = "AWS",
+        Category = "Cloud & DevOps",
+        SortOrder = 2
+    },
+    new Skill
+    {
+        Name = "Docker",
+        Category = "Cloud & DevOps",
+        SortOrder = 3
+    },
+    new Skill
+    {
+        Name = "Git",
+        Category = "Cloud & DevOps",
+        SortOrder = 4
+    },
 
-                new Skill
-                {
-                    Name = "Rillion One",
-                    Category = "AP & Invoice Automation",
-                    SortOrder = 1
-                },
-                new Skill
-                {
-                    Name = "Medius Invoice Workflow",
-                    Category = "AP & Invoice Automation",
-                    SortOrder = 2
-                },
-                new Skill
-                {
-                    Name = "Proceedo",
-                    Category = "AP & Invoice Automation",
-                    SortOrder = 3
-                },
-                new Skill
-                {
-                    Name = "Klippa",
-                    Category = "AP & Invoice Automation",
-                    SortOrder = 4
-                }
-            ],
+    new Skill
+    {
+        Name = "Technical Problem Solving",
+        Category = "Core Skills",
+        SortOrder = 1
+    },
+    new Skill
+    {
+        Name = "Team Coordination",
+        Category = "Core Skills",
+        SortOrder = 2
+    },
+    new Skill
+    {
+        Name = "Identity & Access Management",
+        Category = "Core Skills",
+        SortOrder = 3
+    },
+    new Skill
+    {
+        Name = "Incident Management",
+        Category = "Core Skills",
+        SortOrder = 4
+    },
+    new Skill
+    {
+        Name = "Communication",
+        Category = "Core Skills",
+        SortOrder = 5
+    }
+],
+           
 
             Languages =
             [
@@ -326,7 +268,7 @@ public class CvDataService
                 new Language
                 {
                     Name = "Engelska",
-                    Proficiency = "Begränsad yrkeskunskap",
+                    Proficiency = "Obegränsat i tal och skrift",
                     SortOrder = 2
                 }
             ]

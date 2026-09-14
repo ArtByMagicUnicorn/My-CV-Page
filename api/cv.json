@@ -1,7 +1,112 @@
 ﻿{
     "profile": {
-        "firstName": "Ana",
-        "lastName": "Gheorghe",
-        "professionalTitle": "JSON TEST"
-    }
+        "firstName": "Martina",
+        "lastName": "Halldin",
+        "professionalTitle": "Junior Cloud Developer | .NET | Azure | Docker",
+        "summaryEnglish": "Cloud Developer student with a background in Helpdesk coordination, technical problem-solving and team coordination. I enjoy bridging the gap between technology and users and am currently focused on building robust cloud solutions in Azure using .NET and Docker.",
+        "summarySwedish": "Cloud Developer-student med bakgrund som samordnare inom Helpdesk, där jag utvecklat en stark förmåga inom teknisk problemlösning och teamkoordinering. Jag trivs i gränslandet mellan teknik och användare och fokuserar nu på att bygga robusta molnlösningar i Azure med .NET och Docker.",
+        "location": "Göteborg med omnejd",
+        "email": "martina.halldin@gmail.com",
+        "linkedInUrl": "https://www.linkedin.com/in/martina-halldin-0ab056114/",
+        "openToWork": true,
+        "preferredWorkMode": "På plats, hybrid eller distans",
+        "profileImageUrl": null,
+        "introVideoUrl": null
+    },
+    "beyondTheNumbers": {
+        "text": "Outside of tech, I enjoy training, drawing and painting, spending time with friends, and board games.",
+        "imageUrl": null,
+        "isVisible": true
+    },
+    "education": [
+        {
+            "school": "YH Campus Mölndal / YRGO",
+            "program": "Cloud Developer",
+            "startYear": 2025,
+            "endYear": 2027,
+            "sortOrder": 1
+        },
+        {
+            "school": "Högskolan i Skövde",
+            "program": "Industriell Ekonomi",
+            "startYear": 2004,
+            "endYear": 2007,
+            "sortOrder": 2
+        }
+    ],
+    "skills": [
+        {
+            "name": "C#",
+            "category": "Development",
+            "sortOrder": 1
+        },
+        {
+            "name": "ASP.NET",
+            "category": "Development",
+            "sortOrder": 2
+        },
+        {
+            "name": "Blazor",
+            "category": "Development",
+            "sortOrder": 3
+        },
+        {
+            "name": "Astro",
+            "category": "Development",
+            "sortOrder": 4
+        },
+        {
+            "name": "Azure",
+            "category": "Cloud & DevOps",
+            "sortOrder": 1
+        },
+        {
+            "name": "AWS",
+            "category": "Cloud & DevOps",
+            "sortOrder": 2
+        },
+        {
+            "name": "Docker",
+            "category": "Cloud & DevOps",
+            "sortOrder": 3
+        },
+        {
+            "name": "Git",
+            "category": "Cloud & DevOps",
+            "sortOrder": 4
+        },
+        {
+            "name": "Technical Problem Solving",
+            "category": "Core Skills",
+            "sortOrder": 1
+        },
+        {
+            "name": "Team Coordination",
+            "category": "Core Skills",
+            "sortOrder": 2
+        },
+        {
+            "name": "Identity & Access Management",
+            "category": "Core Skills",
+            "sortOrder": 3
+        },
+        {
+            "name": "Incident Management",
+            "category": "Core Skills",
+            "sortOrder": 4
+        }
+    ],
+    "languages": [
+        {
+            "name": "Svenska",
+            "proficiency": "Modersmål",
+            "sortOrder": 1
+        },
+        {
+            "name": "Engelska",
+            "proficiency": "Flytande i tal och skrift",
+            "sortOrder": 2
+        }
+    ],
+    "certifications": []
 }
