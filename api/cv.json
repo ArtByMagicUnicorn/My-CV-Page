@@ -13,6 +13,56 @@
         "profileImageUrl": null,
         "introVideoUrl": null
     },
+    "experiences": [
+        {
+            "jobTitle": "Helpdesktekniker / Samordnare - IT",
+            "company": "Mölndals stad",
+            "location": "Mölndal",
+            "workMode": null,
+            "startDate": "2015-01-01",
+            "endDate": null,
+            "isCurrent": true,
+            "description": "Arbetar med teknisk support, samordning, behörighetsadministration och incidenthantering i en bred IT-miljö.",
+            "highlights": [
+                "Samordningsansvar inom Helpdesk med daglig koordinering, prioritering och operativt stöd.",
+                "Behörighetsadministration och hantering av konsultkonton med fokus på säkerhet och användarhantering.",
+                "Felsökning och hantering av komplexa tekniska incidenter i flera system och plattformar."
+            ],
+            "sortOrder": 1
+        },
+        {
+            "jobTitle": "Telefonist - Växeln",
+            "company": "VGR Regionservice",
+            "location": "Göteborg",
+            "workMode": null,
+            "startDate": "2008-01-01",
+            "endDate": "2015-01-01",
+            "isCurrent": false,
+            "description": "Arbetade med telefoni, larmhantering och administration för sjukhus och andra verksamheter inom Västra Götalandsregionen.",
+            "highlights": [
+                "Besvarade och vidarekopplade samtal för sjukhus och andra verksamheter inom VGR.",
+                "Hanterade medicinska larm för Sahlgrenska Universitetssjukhuset.",
+                "Arbetade med schemaläggningsadministration."
+            ],
+            "sortOrder": 2
+        },
+        {
+            "jobTitle": "Vårdbiträde - Hemtjänsten",
+            "company": "Skövde kommun",
+            "location": "Skövde",
+            "workMode": null,
+            "startDate": "2004-01-01",
+            "endDate": "2007-01-01",
+            "isCurrent": false,
+            "description": "Arbetade inom hemtjänsten med omsorg, service och stöd i brukarnas vardag.",
+            "highlights": [
+                "Läkemedelsutdelning.",
+                "Hushållsarbete, personlig omvårdnad och ärenden.",
+                "Tillsyn och stöd i vardagen."
+            ],
+            "sortOrder": 3
+        }
+    ],
     "beyondTheNumbers": {
         "text": "Outside of tech, I enjoy training, drawing and painting, spending time with friends, and board games.",
         "imageUrl": null,

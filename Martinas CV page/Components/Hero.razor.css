@@ -37,7 +37,7 @@
 
 .hero__eyebrow {
     margin: 0 0 1rem;
-    color: #826e5d;
+    color: var(--accent);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.16em;
@@ -55,7 +55,7 @@
 
     .hero__name span {
         display: block;
-        color: #806957;
+        color: var(--accent);
     }
 
 .hero__title {
@@ -143,7 +143,7 @@
 .hero__portrait-placeholder {
     display: grid;
     place-items: center;
-    background: linear-gradient( 145deg, #e7ddd3, #cbbbab );
+    background: linear-gradient(145deg, #eee9f0, #cfc3d4);
 }
 
     .hero__portrait-placeholder span {
@@ -168,7 +168,7 @@
 }
 
     .hero__floating-card span {
-        color: #888178;
+        color: var(--accent);
         font-size: 0.7rem;
         text-transform: uppercase;
         letter-spacing: 0.12em;

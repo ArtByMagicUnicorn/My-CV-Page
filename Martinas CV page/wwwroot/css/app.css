@@ -1,11 +1,11 @@
 :root {
-    --background: #f8f7f4;
+    --background: #f7f6f8;
     --surface: #ffffff;
-    --text: #242424;
-    --text-muted: #6d6d6d;
-    --accent: #765c4d;
-    --accent-light: #eee8e4;
-    --border: #dedbd7;
+    --text: #29262d;
+    --text-muted: #706b75;
+    --accent: #765f7d;
+    --accent-light: #eee9f0;
+    --border: #ded9e1;
     --content-width: 1100px;
 }
 
@@ -23,6 +23,12 @@ body {
     color: var(--text);
     font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Space Grotesk", sans-serif;
 }
 
 main {

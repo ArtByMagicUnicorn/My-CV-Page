@@ -8,7 +8,7 @@ namespace api.Services;
 
 public class CvStorageService
 {
-    private const string ContainerName = "martina-cv-data-v3";
+    private const string ContainerName = "martina-cv-data-v4";
     private const string BlobName = "cv.json";
 
     private readonly BlobContainerClient _container;
