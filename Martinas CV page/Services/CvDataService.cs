@@ -278,12 +278,6 @@ public class CvDataService
     {
         return await _http.GetFromJsonAsync<CvData>("cv.json");
     }
-
-    public async Task SaveCvAsync(CvData cv)
-    {
-        var response = await _http.PutAsJsonAsync("api/cv", cv);
-        response.EnsureSuccessStatusCode();
-    }
 }
 
 
