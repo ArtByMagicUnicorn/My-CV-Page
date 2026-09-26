@@ -276,7 +276,7 @@ public class CvDataService
     }
     public async Task<CvData?> GetCvAsync()
     {
-        return await _http.GetFromJsonAsync<CvData>("api/cv");
+        return await _http.GetFromJsonAsync<CvData>("cv.json");
     }
 
     public async Task SaveCvAsync(CvData cv)

@@ -12,13 +12,9 @@ namespace Ana_CV_page
             builder.RootComponents.Add<App>("#app");
             builder.RootComponents.Add<HeadOutlet>("head::after");
 
-            var apiBaseAddress = builder.HostEnvironment.IsDevelopment()
-    ? "http://localhost:7279/"
-    : builder.HostEnvironment.BaseAddress;
-
             builder.Services.AddScoped(sp => new HttpClient
             {
-                BaseAddress = new Uri(apiBaseAddress)
+                BaseAddress = new Uri(builder.HostEnvironment.BaseAddress)
             });
 
             builder.Services.AddScoped<CvDataService>();

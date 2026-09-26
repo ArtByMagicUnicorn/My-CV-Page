@@ -57,17 +57,8 @@
 
     <div class="hero__visual">
         <div class="hero__portrait">
-            @if (!string.IsNullOrWhiteSpace(Profile.ProfileImageUrl))
-            {
-                <img src="/images/martina-halldin.png"
-                     alt="@($"{Profile.FirstName} {Profile.LastName}")" />
-            }
-            else
-            {
-                <div class="hero__portrait-placeholder">
-                    <span>MH</span>
-                </div>
-            }
+            <img src="/images/martina-halldin.png"
+                 alt="@($"{Profile.FirstName} {Profile.LastName}")" />
         </div>
 
         <div class="hero__floating-card">
