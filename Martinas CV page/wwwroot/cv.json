@@ -2,63 +2,60 @@
     "profile": {
         "firstName": "Martina",
         "lastName": "Halldin",
-        "professionalTitle": "Junior Cloud Developer | .NET | Azure | Docker",
-        "summaryEnglish": "Cloud Developer student with a background in Helpdesk coordination, technical problem-solving and team coordination. I enjoy bridging the gap between technology and users and am currently focused on building robust cloud solutions in Azure using .NET and Docker.",
+        "professionalTitle": "Cloud Developer Student | C# · .NET · Azure · Backend Development | 10+ Years in IT Operations",
+        "summaryEnglish": "I’m a Cloud Developer student at YH Campus Mölndal with more than 10 years of professional experience in IT operations and technical support. I’m currently transitioning into software and cloud development, with a focus on C#, .NET, ASP.NET Core, Azure, backend development, Docker and CI/CD. During my studies, I’ve developed cloud-based applications using technologies including Azure Functions, Blob Storage, Entra ID, Entity Framework, GitHub Actions and Docker. I particularly enjoy the intersection between software development, cloud infrastructure, security and problem-solving. My previous IT experience has given me more than technical troubleshooting skills. I’m used to taking responsibility, communicating with both technical and non-technical users, improving processes and working in production environments where reliability matters. I’m currently looking for a LIA internship in the Gothenburg region from 25 January to 11 June 2027, where I can continue developing within backend, cloud or DevOps while contributing my previous professional IT experience to the team.",
         "summarySwedish": "Cloud Developer-student med bakgrund som samordnare inom Helpdesk, där jag utvecklat en stark förmåga inom teknisk problemlösning och teamkoordinering. Jag trivs i gränslandet mellan teknik och användare och fokuserar nu på att bygga robusta molnlösningar i Azure med .NET och Docker.",
-        "location": "Göteborg med omnejd",
+        "location": "Göteborg and close-by areas",
         "email": "martina.halldin@gmail.com",
         "linkedInUrl": "https://www.linkedin.com/in/martina-halldin-0ab056114/",
         "openToWork": true,
-        "preferredWorkMode": "På plats, hybrid eller distans",
-        "profileImageUrl": null,
-        "introVideoUrl": null
+        "preferredWorkMode": "On-site, Hybrid or Remote"
     },
     "experiences": [
         {
-            "jobTitle": "Helpdesktekniker / Samordnare - IT",
+            "jobTitle": "Helpdesk support technician / Coordinator - IT",
             "company": "Mölndals stad",
             "location": "Mölndal",
             "workMode": null,
-            "startDate": "2015-01-01",
+            "startDate": "2015-06-01",
             "endDate": null,
             "isCurrent": true,
-            "description": "Arbetar med teknisk support, samordning, behörighetsadministration och incidenthantering i en bred IT-miljö.",
+            "description": "Annual savings — Identified unused telecommunications subscriptions through systematic analysis, contributing to approximately SEK 500,000 in recurring annual cost savings. Shorter lead time — Initiated improvements to account administration processes, reducing average processing time from approximately 7 days to 3 days. Service-level improvement — Contributed to developing and optimizing Helpdesk workflows, helping the team improve service levels. Helpdesk coordination — Coordinated daily Helpdesk operations during 2024–2025, including case prioritization and operational support for team members. Identity & Access Management — Managed permissions and consultant accounts in a large municipal IT environment, building extensive practical experience in identity, access and user administration. Technical support & communication — Resolved technical incidents across a diverse IT environment while adapting communication to users with widely varying levels of technical expertise.",
             "highlights": [
-                "Samordningsansvar inom Helpdesk med daglig koordinering, prioritering och operativt stöd.",
-                "Behörighetsadministration och hantering av konsultkonton med fokus på säkerhet och användarhantering.",
-                "Felsökning och hantering av komplexa tekniska incidenter i flera system och plattformar."
+                "High communication skills",
+                "Adaptability",
+                "Analytical thinking"
             ],
             "sortOrder": 1
         },
         {
-            "jobTitle": "Telefonist - Växeln",
+            "jobTitle": "Switchboard operator",
             "company": "VGR Regionservice",
             "location": "Göteborg",
             "workMode": null,
             "startDate": "2008-01-01",
-            "endDate": "2015-01-01",
+            "endDate": "2015-05-30",
             "isCurrent": false,
-            "description": "Arbetade med telefoni, larmhantering och administration för sjukhus och andra verksamheter inom Västra Götalandsregionen.",
+            "description": "Handled high-volume communication and time-critical medical alarms for hospital operations, developing strong skills in communication, prioritization and working under pressure.",
             "highlights": [
-                "Besvarade och vidarekopplade samtal för sjukhus och andra verksamheter inom VGR.",
-                "Hanterade medicinska larm för Sahlgrenska Universitetssjukhuset.",
-                "Arbetade med schemaläggningsadministration."
+                "Flexible under pressure",
+                "Professional communication",
+                "Prioritization"
             ],
             "sortOrder": 2
         },
         {
-            "jobTitle": "Vårdbiträde - Hemtjänsten",
+            "jobTitle": "Care Assistant",
             "company": "Skövde kommun",
             "location": "Skövde",
             "workMode": null,
             "startDate": "2004-01-01",
             "endDate": "2007-01-01",
             "isCurrent": false,
-            "description": "Arbetade inom hemtjänsten med omsorg, service och stöd i brukarnas vardag.",
+            "description": "Provided home care and practical support to elderly and care-dependent individuals, including household tasks, medication distribution and regular welfare checks. Worked independently in clients’ homes while following established care routines and adapting support to individual needs. The role required reliability, empathy and a strong sense of responsibility.",
             "highlights": [
-                "Läkemedelsutdelning.",
-                "Hushållsarbete, personlig omvårdnad och ärenden.",
-                "Tillsyn och stöd i vardagen."
+                "Reliability",
+                "Ability to understand and empathize with clients"
             ],
             "sortOrder": 3
         }
@@ -148,13 +145,13 @@
     ],
     "languages": [
         {
-            "name": "Svenska",
-            "proficiency": "Modersmål",
+            "name": "Swedish",
+            "proficiency": "Native tongue",
             "sortOrder": 1
         },
         {
-            "name": "Engelska",
-            "proficiency": "Flytande i tal och skrift",
+            "name": "English",
+            "proficiency": "Fluent in speaking and writing",
             "sortOrder": 2
         }
     ],

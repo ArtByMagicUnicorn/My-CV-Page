@@ -2,7 +2,6 @@
 
 public class Profile
 {
-    public int Id { get; set; }
 
     public string FirstName { get; set; } = string.Empty;
     public string LastName { get; set; } = string.Empty;
@@ -15,11 +14,8 @@ public class Profile
     public string Location { get; set; } = string.Empty;
 
     public string Email { get; set; } = string.Empty;
-    public string? Phone { get; set; }
 
     public string? LinkedInUrl { get; set; }
-    public string? ProfileImageUrl { get; set; }
-    public string? IntroVideoUrl { get; set; }
 
     public bool OpenToWork { get; set; }
 
