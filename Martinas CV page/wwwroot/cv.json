@@ -20,7 +20,34 @@
             "startDate": "2015-06-01",
             "endDate": null,
             "isCurrent": true,
-            "description": "Annual savings — Identified unused telecommunications subscriptions through systematic analysis, contributing to approximately SEK 500,000 in recurring annual cost savings. Shorter lead time — Initiated improvements to account administration processes, reducing average processing time from approximately 7 days to 3 days. Service-level improvement — Contributed to developing and optimizing Helpdesk workflows, helping the team improve service levels. Helpdesk coordination — Coordinated daily Helpdesk operations during 2024–2025, including case prioritization and operational support for team members. Identity & Access Management — Managed permissions and consultant accounts in a large municipal IT environment, building extensive practical experience in identity, access and user administration. Technical support & communication — Resolved technical incidents across a diverse IT environment while adapting communication to users with widely varying levels of technical expertise.",
+            "description": null,
+            "description": "Technical support and Helpdesk coordination in a large municipal IT environment, with responsibilities spanning incident handling, user administration, Identity & Access Management and operational support.",
+            "achievements": [
+                {
+                    "title": "Annual savings",
+                    "description": "Identified unused telecommunications subscriptions through systematic analysis, contributing to approximately SEK 500,000 in recurring annual cost savings."
+                },
+                {
+                    "title": "Shorter lead time",
+                    "description": "Initiated improvements to account administration processes, reducing average processing time from approximately 7 days to 3 days."
+                },
+                {
+                    "title": "Service-level improvement",
+                    "description": "Contributed to developing and optimizing Helpdesk workflows, helping the team improve service levels."
+                },
+                {
+                    "title": "Helpdesk coordination",
+                    "description": "Coordinated daily Helpdesk operations during 2024–2025, including case prioritization and operational support for team members."
+                },
+                {
+                    "title": "Identity & Access Management",
+                    "description": "Managed permissions and consultant accounts in a large municipal IT environment, building extensive practical experience in identity, access and user administration."
+                },
+                {
+                    "title": "Technical support & communication",
+                    "description": "Resolved technical incidents across a diverse IT environment while adapting communication to users with widely varying levels of technical expertise."
+                }
+            ],
             "highlights": [
                 "High communication skills",
                 "Adaptability",
@@ -71,6 +98,7 @@
             "program": "Cloud Developer",
             "startYear": 2025,
             "endYear": 2027,
+            "Description": "The Cloud Developer program at YH Campus Mölndal is a two-year vocational education that focuses on developing skills in cloud computing, software development, and related technologies. The curriculum covers a range of topics including C#, .NET, ASP.NET Core, Azure services, backend development, Docker, and CI/CD practices. Students gain hands-on experience through projects and practical exercises, preparing them for careers in cloud development and related fields.",
             "sortOrder": 1
         },
         {

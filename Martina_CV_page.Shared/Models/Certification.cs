@@ -2,8 +2,6 @@
 { 
 public class Certification
 {
-    public int Id { get; set; }
-
     public string Title { get; set; } = string.Empty;
     public string? Issuer { get; set; }
     public string? Description { get; set; }

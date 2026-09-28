@@ -49,6 +49,19 @@
                     </p>
                 }
 
+                @if (Experience.Achievements.Count > 0)
+                {
+                    <div class="experience-card__achievements">
+                        @foreach (var achievement in Experience.Achievements)
+                        {
+                            <div class="experience-card__achievement">
+                                <strong>@achievement.Title</strong>
+                                <span>@achievement.Description</span>
+                            </div>
+                        }
+                    </div>
+                }
+
                 @if (Experience.Highlights.Count > 0)
                 {
                     <div class="experience-card__highlights">

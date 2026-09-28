@@ -80,6 +80,30 @@
     line-height: 1.7;
 }
 
+.experience-card__achievements {
+    display: grid;
+    gap: 0.75rem;
+    max-width: 700px;
+    margin: 1.5rem 0;
+}
+
+.experience-card__achievement {
+    display: grid;
+    gap: 0.2rem;
+    padding-left: 1rem;
+    border-left: 2px solid var(--accent);
+}
+
+    .experience-card__achievement strong {
+        color: var(--text);
+        font-size: 0.9rem;
+    }
+
+    .experience-card__achievement span {
+        color: var(--text-muted);
+        line-height: 1.6;
+    }
+
 .experience-card__highlights {
     display: flex;
     flex-wrap: wrap;

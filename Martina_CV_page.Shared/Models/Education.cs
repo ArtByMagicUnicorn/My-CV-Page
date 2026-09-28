@@ -2,8 +2,6 @@
 
 public class Education
 {
-    public int Id { get; set; }
-
     public string School { get; set; } = string.Empty;
     public string Program { get; set; } = string.Empty;
 

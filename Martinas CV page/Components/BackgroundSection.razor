@@ -24,6 +24,13 @@
                         @education.School
                     </p>
 
+                    @if (!string.IsNullOrWhiteSpace(education.Description))
+                    {
+                        <p class="background-item__description">
+                            @education.Description
+                        </p>
+                    }
+
                 </article>
             }
         </div>

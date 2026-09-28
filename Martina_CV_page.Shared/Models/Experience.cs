@@ -2,8 +2,6 @@
 
 public class Experience
 {
-    public int Id { get; set; }
-
     public string JobTitle { get; set; } = string.Empty;
     public string Company { get; set; } = string.Empty;
 
@@ -16,6 +14,8 @@ public class Experience
     public bool IsCurrent { get; set; }
 
     public string Description { get; set; } = string.Empty;
+
+    public List<Achievement> Achievements { get; set; } = [];
 
     public int SortOrder { get; set; }
 
