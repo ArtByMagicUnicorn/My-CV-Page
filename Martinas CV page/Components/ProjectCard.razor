@@ -1,0 +1,56 @@
+﻿@using Ana_CV_page.Models
+
+<article class="project-card">
+    <h3>@Project.Title</h3>
+
+    <p>@Project.Description</p>
+
+    @if (!string.IsNullOrWhiteSpace(Project.Contribution))
+    {
+        <div class="project-card__contribution">
+            <strong>My contribution</strong>
+            <p>@Project.Contribution</p>
+        </div>
+    }
+
+    @if (Project.Technologies.Count > 0)
+    {
+        <div class="project-card__technologies">
+            @foreach (var technology in Project.Technologies)
+            {
+                <span>@technology</span>
+            }
+        </div>
+    }
+
+    @if (!string.IsNullOrWhiteSpace(Project.LiveUrl) ||
+     !string.IsNullOrWhiteSpace(Project.GitHubUrl))
+    {
+        <div class="project-card__links">
+            @if (!string.IsNullOrWhiteSpace(Project.LiveUrl))
+            {
+                <a class="project-card__link"
+                   href="@Project.LiveUrl"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View live →
+                </a>
+            }
+
+            @if (!string.IsNullOrWhiteSpace(Project.GitHubUrl))
+            {
+                <a class="project-card__link"
+                   href="@Project.GitHubUrl"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View on GitHub →
+                </a>
+            }
+        </div>
+    }
+</article>
+
+@code {
+    [Parameter, EditorRequired]
+    public Project Project { get; set; } = new();
+}

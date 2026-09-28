@@ -87,9 +87,64 @@
             "sortOrder": 3
         }
     ],
+    "projects": [
+        {
+            "title": "Ana CV – Serverless CV Management Platform",
+            "description": "Designed and developed a full-stack CV platform for a real user, combining a public Blazor WebAssembly frontend with a protected administration interface and serverless Azure Functions backend.",
+            "contribution": "Implemented Entra ID authentication and role-based authorization, persistent CV and media management using Azure Blob Storage, and automated CI/CD with GitHub Actions. Deployed the application to Azure Static Web Apps with production configuration and credentials managed securely in Azure.",
+            "technologies": [
+                "C#",
+                ".NET",
+                "Blazor WebAssembly",
+                "Azure Functions",
+                "Azure Blob Storage",
+                "Entra ID",
+                "Azure Static Web Apps",
+                "GitHub Actions"
+            ],
+            "githubUrl": "https://github.com/ArtByMagicUnicorn/Ana-CV-page",
+            "liveUrl": "https://gentle-mud-0bc8c7010.3.azurestaticapps.net/",
+            "imageUrl": null,
+            "sortOrder": 1
+        },
+        {
+            "title": "Viral Panic",
+            "description": "Developed a cloud-based application designed to handle sudden increases in traffic, with a focus on scalability, infrastructure and deployment in Azure.",
+            "contribution": "Worked with horizontal scaling, load balancing and load testing to evaluate how the application behaved under increased traffic. Explored infrastructure choices and their impact on performance, scalability and cost.",
+            "technologies": [
+                "Azure",
+                "Cloud Architecture",
+                "Load Balancing",
+                "Horizontal Scaling",
+                "Load Testing"
+            ],
+            "githubUrl": null,
+            "liveUrl": null,
+            "imageUrl": null,
+            "sortOrder": 2
+        },
+        {
+            "title": "The Snaxers",
+            "description": "Developed a cloud-based e-commerce application as part of a team project, with a focus on backend functionality, security and cloud integration.",
+            "contribution": "Implemented CRUD functionality, JWT-based API authentication, cookie handling, CSRF protection and Azure Blob Storage integration. Contributed to a solution using containerization, Azure deployment and CI/CD.",
+            "technologies": [
+                "C#",
+                ".NET",
+                "Azure",
+                "Azure Blob Storage",
+                "JWT",
+                "Docker",
+                "CI/CD"
+            ],
+            "githubUrl": "https://github.com/School-Be-Fun-They-said/The-Snaxers",
+            "liveUrl": null,
+            "imageUrl": null,
+            "sortOrder": 3
+        }
+    ],
     "beyondTheNumbers": {
-        "text": "Outside of tech, I enjoy training, drawing and painting, spending time with friends, and board games.",
-        "imageUrl": null,
+        "text": "Outside of tech, I’m happiest when life has a little colour in it. I love drawing and painting, training, board games, spending time with friends and family, and trying things I’ve never done before.\n\nI’m curious by nature and still have a bit of a child’s sense of wonder — which may explain the unicorn collection. I love driving, dream of seeing the world from a hot-air balloon, and will happily try something new at least once. Unless it involves bungee jumping. Some boundaries are perfectly healthy.\n\nThe people around me mean a lot to me, and I’m lucky to be an aunt, bonus aunt and godmother. I like to laugh, create, learn and explore — but I also know when it’s time to put the unicorns aside and be the responsible adult in the room.",
+        "imageUrl": "/images/beyond-martina.png",
         "isVisible": true
     },
     "education": [
@@ -116,19 +171,24 @@
             "sortOrder": 1
         },
         {
-            "name": "ASP.NET",
+            "name": ".NET",
             "category": "Development",
             "sortOrder": 2
         },
         {
-            "name": "Blazor",
+            "name": "ASP.NET Core",
             "category": "Development",
             "sortOrder": 3
         },
         {
-            "name": "Astro",
+            "name": "Blazor",
             "category": "Development",
             "sortOrder": 4
+        },
+        {
+            "name": "Entity Framework",
+            "category": "Development",
+            "sortOrder": 5
         },
         {
             "name": "Azure",
@@ -136,7 +196,7 @@
             "sortOrder": 1
         },
         {
-            "name": "AWS",
+            "name": "GitHub Actions",
             "category": "Cloud & DevOps",
             "sortOrder": 2
         },
@@ -152,22 +212,22 @@
         },
         {
             "name": "Technical Problem Solving",
-            "category": "Core Skills",
+            "category": "IT Operations & Collaboration",
             "sortOrder": 1
         },
         {
             "name": "Team Coordination",
-            "category": "Core Skills",
+            "category": "IT Operations & Collaboration",
             "sortOrder": 2
         },
         {
             "name": "Identity & Access Management",
-            "category": "Core Skills",
+            "category": "IT Operations & Collaboration",
             "sortOrder": 3
         },
         {
             "name": "Incident Management",
-            "category": "Core Skills",
+            "category": "IT Operations & Collaboration",
             "sortOrder": 4
         }
     ],
