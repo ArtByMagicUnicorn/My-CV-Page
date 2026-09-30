@@ -201,6 +201,9 @@
     }
 
     .hero__floating-card {
-        right: 0;
+        right: 50%;
+        bottom: -1.5rem;
+        transform: translateX(50%);
+        width: max-content;
     }
 }
