@@ -1,6 +1,6 @@
 ﻿<nav class="topnav">
     <div class="topnav__inner">
-        <a class="topnav__brand" href="#">
+        <a class="topnav__brand" href="#top">
             <img src="images/martina-mark.png"
                  alt="Martina Halldin logo"
                  class="topnav__logo" />
@@ -8,14 +8,38 @@
             <span>Martina Halldin</span>
         </a>
 
-        <div class="topnav__links">
-            <a href="#top">About</a>
-            <a href="#background">Education</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#experience">Experience</a>
-            <a href="#beyond">Beyond the clouds</a>
-            <a href="#contact">Contact</a>
+        <button class="topnav__toggle"
+                type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="@_menuOpen"
+                @onclick="ToggleMenu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <div class="topnav__links @(_menuOpen ? "topnav__links--open" : "")">
+            <a href="#top" @onclick="CloseMenu">About</a>
+            <a href="#background" @onclick="CloseMenu">Education</a>
+            <a href="#skills" @onclick="CloseMenu">Skills</a>
+            <a href="#projects" @onclick="CloseMenu">Projects</a>
+            <a href="#experience" @onclick="CloseMenu">Experience</a>
+            <a href="#beyond" @onclick="CloseMenu">Beyond the clouds</a>
+            <a href="#contact" @onclick="CloseMenu">Contact</a>
         </div>
     </div>
 </nav>
+
+@code {
+    private bool _menuOpen;
+
+    private void ToggleMenu()
+    {
+        _menuOpen = !_menuOpen;
+    }
+
+    private void CloseMenu()
+    {
+        _menuOpen = false;
+    }
+}

@@ -50,20 +50,6 @@
     font-size: 0.95rem;
 }
 
-.language-item {
-    position: relative;
-    padding-right: 2rem;
-}
-
-    .language-item::after {
-        content: "●";
-        position: absolute;
-        top: 1.8rem;
-        right: 0;
-        color: var(--accent);
-        font-size: 0.6rem;
-    }
-
 #background {
     scroll-margin-top: 6rem;
 }

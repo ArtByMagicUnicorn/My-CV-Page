@@ -20,7 +20,6 @@
             "startDate": "2015-06-01",
             "endDate": null,
             "isCurrent": true,
-            "description": null,
             "description": "Technical support and Helpdesk coordination in a large municipal IT environment, with responsibilities spanning incident handling, user administration, Identity & Access Management and operational support.",
             "achievements": [
                 {
@@ -29,11 +28,11 @@
                 },
                 {
                     "title": "Shorter lead time",
-                    "description": "Initiated improvements to account administration processes, reducing average processing time from approximately 7 days to 3 days."
+                    "description": "Initiated process improvements in account administration, reducing average processing time from approximately 7 days to 3 days."
                 },
                 {
                     "title": "Service-level improvement",
-                    "description": "Contributed to developing and optimizing Helpdesk workflows, helping the team improve service levels."
+                    "description": "Contributed to developing and optimizing Helpdesk workflows to create more efficient and consistent case handling."
                 },
                 {
                     "title": "Helpdesk coordination",
@@ -49,7 +48,7 @@
                 }
             ],
             "highlights": [
-                "High communication skills",
+                "Communication",
                 "Adaptability",
                 "Analytical thinking"
             ],
@@ -65,7 +64,7 @@
             "isCurrent": false,
             "description": "Handled high-volume communication and time-critical medical alarms for hospital operations, developing strong skills in communication, prioritization and working under pressure.",
             "highlights": [
-                "Flexible under pressure",
+                "Calm under pressure",
                 "Professional communication",
                 "Prioritization"
             ],
@@ -82,7 +81,7 @@
             "description": "Provided home care and practical support to elderly and care-dependent individuals, including household tasks, medication distribution and regular welfare checks. Worked independently in clients’ homes while following established care routines and adapting support to individual needs. The role required reliability, empathy and a strong sense of responsibility.",
             "highlights": [
                 "Reliability",
-                "Ability to understand and empathize with clients"
+                "Empathy"
             ],
             "sortOrder": 3
         }
@@ -91,7 +90,7 @@
         {
             "title": "Ana CV – Serverless CV Management Platform",
             "description": "Designed and developed a full-stack CV platform for a real user, combining a public Blazor WebAssembly frontend with a protected administration interface and serverless Azure Functions backend.",
-            "contribution": "Implemented Entra ID authentication and role-based authorization, persistent CV and media management using Azure Blob Storage, and automated CI/CD with GitHub Actions. Deployed the application to Azure Static Web Apps with production configuration and credentials managed securely in Azure.",
+            "contribution": "Implemented Entra ID authentication and role-based authorization, persistent CV and media management using Azure Blob Storage, and automated CI/CD with GitHub Actions. Deployed the application to Azure Static Web Apps with production configuration and secure environment settings.",
             "technologies": [
                 "C#",
                 ".NET",
@@ -126,7 +125,7 @@
         {
             "title": "The Snaxers",
             "description": "Developed a cloud-based e-commerce application as part of a team project, with a focus on backend functionality, security and cloud integration.",
-            "contribution": "Implemented CRUD functionality, JWT-based API authentication, cookie handling, CSRF protection and Azure Blob Storage integration. Contributed to a solution using containerization, Azure deployment and CI/CD.",
+            "contribution": "Implemented CRUD functionality, JWT-based API authentication, cookie handling, CSRF protection and Azure Blob Storage integration. Contributed to the solution through containerization, Azure deployment and CI/CD",
             "technologies": [
                 "C#",
                 ".NET",
@@ -153,14 +152,15 @@
             "program": "Cloud Developer",
             "startYear": 2025,
             "endYear": 2027,
-            "Description": "The Cloud Developer program at YH Campus Mölndal is a two-year vocational education that focuses on developing skills in cloud computing, software development, and related technologies. The curriculum covers a range of topics including C#, .NET, ASP.NET Core, Azure services, backend development, Docker, and CI/CD practices. Students gain hands-on experience through projects and practical exercises, preparing them for careers in cloud development and related fields.",
+            "description": "Two-year Higher Vocational Education programme focused on cloud development and modern backend technologies. The programme includes C#, .NET, ASP.NET Core, Azure, Docker and CI/CD, with a strong emphasis on hands-on projects and practical development.",
             "sortOrder": 1
         },
         {
-            "school": "Högskolan i Skövde",
-            "program": "Industriell Ekonomi",
+            "school": "University of Skövde",
+            "program": "Industrial Economics",
             "startYear": 2004,
             "endYear": 2007,
+            "Description": "Studies in Logistics, Supply Chain Management, Economics, Statistics, Project management and Conflict Resolution",
             "sortOrder": 2
         }
     ],

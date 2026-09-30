@@ -4,17 +4,16 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Martina CV page</title>
+    <title>Martina Halldin | Cloud Developer</title>
+    <meta name="description" content="Portfolio of Martina Halldin, Cloud Developer student with experience in C#, .NET, Azure, backend development and IT operations." />
     <base href="/" />
     <link rel="preload" id="webassembly" />
-    <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css" />
     <link rel="stylesheet" href="lib/bootstrap/dist/css/bootstrap.min.css" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/app.css" />
     <link rel="stylesheet" href="css/app.css" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link href="Martina CV page.styles.css" rel="stylesheet" />
@@ -36,78 +35,7 @@
         <span class="dismiss">🗙</span>
     </div>
     <script src="_framework/blazor.webassembly#[.{fingerprint}].js"></script>
-    <script>
-        window.formatBeyondText = (elementId, marker) => {
-            const textarea = document.getElementById(elementId);
-
-            if (!textarea) {
-                return;
-            }
-
-            const start = textarea.selectionStart;
-            const end = textarea.selectionEnd;
-            const selectedText = textarea.value.substring(start, end);
-
-            if (!selectedText) {
-                return;
-            }
-
-            const before = textarea.value.substring(
-                Math.max(0, start - marker.length),
-                start
-            );
-
-            const after = textarea.value.substring(
-                end,
-                end + marker.length
-            );
-
-            // Markören ligger utanför den markerade texten → ta bort den.
-            if (before === marker && after === marker) {
-                textarea.setRangeText(
-                    selectedText,
-                    start - marker.length,
-                    end + marker.length,
-                    "select"
-                );
-            }
-
-            // Markören ingår redan i själva markeringen → ta bort den.
-            else if (
-                selectedText.startsWith(marker) &&
-                selectedText.endsWith(marker) &&
-                selectedText.length > marker.length * 2
-            ) {
-                const plainText = selectedText.substring(
-                    marker.length,
-                    selectedText.length - marker.length
-                );
-
-                textarea.setRangeText(
-                    plainText,
-                    start,
-                    end,
-                    "select"
-                );
-            }
-
-            // Ingen formattering ännu → lägg till.
-            else {
-                textarea.setRangeText(
-                    marker + selectedText + marker,
-                    start,
-                    end,
-                    "select"
-                );
-            }
-
-            textarea.dispatchEvent(
-                new Event("change", { bubbles: true })
-            );
-
-            textarea.focus();
-        };
-    </script>
+    
 </body>
 
 </html>

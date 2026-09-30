@@ -33,7 +33,7 @@
 
 .contact__eyebrow {
     margin: 0 0 1.5rem;
-    color: #cbb8ab;
+    color: var(--accent-light);
     font-size: 0.78rem;
     font-weight: 700;
     letter-spacing: 0.18em;
@@ -49,7 +49,7 @@
 }
 
     .contact h2 span {
-        color: #b99b89;
+        color: var(--accent);
     }
 
 .contact__intro {
