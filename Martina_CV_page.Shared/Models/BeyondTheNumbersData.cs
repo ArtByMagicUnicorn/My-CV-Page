@@ -2,7 +2,7 @@
 
 public class BeyondTheNumbersData
 {
-    public string Text { get; set; } = string.Empty;
+    public LocalizedText Text { get; set; } = new();
     public string? ImageUrl { get; set; }
     public bool IsVisible { get; set; } = true;
 }

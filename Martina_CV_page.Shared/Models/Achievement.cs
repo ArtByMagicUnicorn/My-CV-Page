@@ -2,6 +2,6 @@
 
 public class Achievement
 {
-    public string Title { get; set; } = string.Empty;
-    public string Description { get; set; } = string.Empty;
+    public LocalizedText Title { get; set; } = new();
+    public LocalizedText Description { get; set; } = new();
 }

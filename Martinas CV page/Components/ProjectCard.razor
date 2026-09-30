@@ -3,13 +3,13 @@
 <article class="project-card">
     <h3>@Project.Title</h3>
 
-    <p>@Project.Description</p>
+    <p>@Project.Description.English</p>
 
-    @if (!string.IsNullOrWhiteSpace(Project.Contribution))
+    @if (!string.IsNullOrWhiteSpace(Project.Contribution.English))
     {
         <div class="project-card__contribution">
             <strong>My contribution</strong>
-            <p>@Project.Contribution</p>
+            <p>@Project.Contribution.English</p>
         </div>
     }
 

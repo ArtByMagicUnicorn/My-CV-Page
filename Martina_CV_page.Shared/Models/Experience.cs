@@ -2,22 +2,21 @@
 
 public class Experience
 {
-    public string JobTitle { get; set; } = string.Empty;
+    public LocalizedText JobTitle { get; set; } = new();
     public string Company { get; set; } = string.Empty;
 
     public string? Location { get; set; }
-    public string? WorkMode { get; set; }
 
     public DateOnly StartDate { get; set; }
     public DateOnly? EndDate { get; set; }
 
     public bool IsCurrent { get; set; }
 
-    public string Description { get; set; } = string.Empty;
+    public LocalizedText Description { get; set; } = new();
 
     public List<Achievement> Achievements { get; set; } = [];
 
     public int SortOrder { get; set; }
 
-    public List<string> Highlights { get; set; } = [];
+    public List<LocalizedText> Highlights { get; set; } = [];
 }

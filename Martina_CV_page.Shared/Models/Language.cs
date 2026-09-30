@@ -2,8 +2,8 @@
 
 public class Language
 {
-    public string Name { get; set; } = string.Empty;
-    public string Proficiency { get; set; } = string.Empty;
+    public LocalizedText Name { get; set; } = new();
+    public LocalizedText Proficiency { get; set; } = new();
 
     public int SortOrder { get; set; }
 }

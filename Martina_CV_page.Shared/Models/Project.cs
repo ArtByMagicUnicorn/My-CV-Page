@@ -3,8 +3,8 @@
 public class Project
 {
     public string Title { get; set; } = string.Empty;
-    public string Description { get; set; } = string.Empty;
-    public string? Contribution { get; set; }
+    public LocalizedText Description { get; set; } = new();
+    public LocalizedText Contribution { get; set; } = new();
 
     public List<string> Technologies { get; set; } = [];
 

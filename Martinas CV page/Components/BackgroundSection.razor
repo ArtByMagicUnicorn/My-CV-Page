@@ -18,16 +18,16 @@
                         @education.StartYear — @education.EndYear
                     </span>
 
-                    <h3>@education.Program</h3>
+                    <h3>@education.Program.English</h3>
 
                     <p>
                         @education.School
                     </p>
 
-                    @if (!string.IsNullOrWhiteSpace(education.Description))
+                    @if (!string.IsNullOrWhiteSpace(education.Description.English))
                     {
                         <p class="background-item__description">
-                            @education.Description
+                            @education.Description.English
                         </p>
                     }
 
@@ -50,10 +50,10 @@
             {
                 <article class="background-item language-item">
 
-                    <h3>@language.Name</h3>
+                    <h3>@language.Name.English</h3>
 
                     <p>
-                        @language.Proficiency
+                        @language.Proficiency.English
                     </p>
 
                 </article>

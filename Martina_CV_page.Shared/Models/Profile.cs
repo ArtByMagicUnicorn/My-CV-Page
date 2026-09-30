@@ -6,10 +6,9 @@ public class Profile
     public string FirstName { get; set; } = string.Empty;
     public string LastName { get; set; } = string.Empty;
 
-    public string ProfessionalTitle { get; set; } = string.Empty;
+    public LocalizedText ProfessionalTitle { get; set; } = new();
 
-    public string SummaryEnglish { get; set; } = string.Empty;
-    public string SummarySwedish { get; set; } = string.Empty;
+    public LocalizedText Summary { get; set; } = new();
 
     public string Location { get; set; } = string.Empty;
 

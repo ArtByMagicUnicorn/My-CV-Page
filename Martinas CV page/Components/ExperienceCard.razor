@@ -18,7 +18,7 @@
 
         <div class="experience-card__header">
             <div>
-                <h3>@Experience.JobTitle</h3>
+                <h3>@Experience.JobTitle.English</h3>
 
                 <p class="experience-card__company">
                     @Experience.Company
@@ -29,11 +29,6 @@
             {
                 <span class="experience-card__location">
                     @Experience.Location
-
-                    @if (!string.IsNullOrWhiteSpace(Experience.WorkMode))
-                    {
-                        <span> · @Experience.WorkMode</span>
-                    }
                 </span>
             }
         </div>
@@ -42,10 +37,10 @@
         {
             <div class="experience-card__details">
 
-                @if (!string.IsNullOrWhiteSpace(Experience.Description))
+                @if (!string.IsNullOrWhiteSpace(Experience.Description.English))
                 {
                     <p class="experience-card__description">
-                        @Experience.Description
+                        @Experience.Description.English
                     </p>
                 }
 
@@ -55,8 +50,8 @@
                         @foreach (var achievement in Experience.Achievements)
                         {
                             <div class="experience-card__achievement">
-                                <strong>@achievement.Title</strong>
-                                <span>@achievement.Description</span>
+                                <strong>@achievement.Title.English</strong>
+                                <span>@achievement.Description.English</span>
                             </div>
                         }
                     </div>
@@ -67,7 +62,7 @@
                     <div class="experience-card__highlights">
                         @foreach (var highlight in Experience.Highlights)
                         {
-                            <span>@highlight</span>
+                            <span>@highlight.English</span>
                         }
                     </div>
                 }

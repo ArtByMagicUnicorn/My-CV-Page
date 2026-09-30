@@ -50,9 +50,9 @@
     public IEnumerable<Skill> Skills { get; set; } = [];
 
     private IEnumerable<IGrouping<string, Skill>> SkillGroups =>
-        Skills
-            .GroupBy(x => x.Category)
-            .OrderBy(x => GetCategoryOrder(x.Key));
+    Skills
+        .GroupBy(x => x.Category.English)
+        .OrderBy(x => GetCategoryOrder(x.Key));
 
     private static int GetCategoryOrder(string category)
     {
