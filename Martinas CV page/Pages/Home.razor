@@ -3,6 +3,8 @@
 @using Ana_CV_page.Services
 @using Ana_CV_page.Components
 @inject CvDataService CvService
+@inject LanguageService LanguageService
+@implements IDisposable
 
 <PageTitle>Martina Halldin</PageTitle>
 
@@ -48,6 +50,17 @@
 
     protected override async Task OnInitializedAsync()
     {
+        LanguageService.OnLanguageChanged += HandleLanguageChanged;
         cv = await CvService.GetCvAsync() ?? new CvData();
+    }
+
+    private void HandleLanguageChanged()
+    {
+        InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose()
+    {
+        LanguageService.OnLanguageChanged -= HandleLanguageChanged;
     }
 }

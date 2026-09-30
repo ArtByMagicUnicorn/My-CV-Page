@@ -1,4 +1,7 @@
-﻿<nav class="topnav">
+﻿@inject Ana_CV_page.Services.LanguageService LanguageService
+@implements IDisposable
+
+<nav class="topnav">
     <div class="topnav__inner">
         <a class="topnav__brand" href="#top">
             <img src="images/martina-mark.png"
@@ -26,12 +29,32 @@
             <a href="#experience" @onclick="CloseMenu">Experience</a>
             <a href="#beyond" @onclick="CloseMenu">Beyond the clouds</a>
             <a href="#contact" @onclick="CloseMenu">Contact</a>
+            <div class="topnav__language">
+                <button type="button"
+                        class="@(LanguageService.CurrentLanguage == "en" ? "active" : "")"
+                        @onclick='() => ChangeLanguage("en")'>
+                    EN
+                </button>
+
+                <span>|</span>
+
+                <button type="button"
+                        class="@(LanguageService.CurrentLanguage == "sv" ? "active" : "")"
+                        @onclick='() => ChangeLanguage("sv")'>
+                    SV
+                </button>
+            </div>
         </div>
     </div>
 </nav>
 
 @code {
     private bool _menuOpen;
+
+    protected override void OnInitialized()
+    {
+        LanguageService.OnLanguageChanged += HandleLanguageChanged;
+    }
 
     private void ToggleMenu()
     {
@@ -41,5 +64,21 @@
     private void CloseMenu()
     {
         _menuOpen = false;
+    }
+
+    private void ChangeLanguage(string language)
+    {
+        LanguageService.SetLanguage(language);
+        _menuOpen = false;
+    }
+
+    private void HandleLanguageChanged()
+    {
+        InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose()
+    {
+        LanguageService.OnLanguageChanged -= HandleLanguageChanged;
     }
 }

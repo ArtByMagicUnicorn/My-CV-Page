@@ -4,7 +4,7 @@
         "lastName": "Halldin",
         "professionalTitle": {
             "english": "Cloud Developer Student | C# · .NET · Azure · Backend Development | 10+ Years in IT Operations",
-            "swedish": ""
+            "swedish": "TEST SVENSKA"
         },
         "summary": {
             "english": "I’m a Cloud Developer student at YH Campus Mölndal with more than 10 years of professional experience in IT operations and technical support. I’m currently transitioning into software and cloud development, with a focus on C#, .NET, ASP.NET Core, Azure, backend development, Docker and CI/CD. During my studies, I’ve developed cloud-based applications using technologies including Azure Functions, Blob Storage, Entra ID, Entity Framework, GitHub Actions and Docker. I particularly enjoy the intersection between software development, cloud infrastructure, security and problem-solving. My previous IT experience has given me more than technical troubleshooting skills. I’m used to taking responsibility, communicating with both technical and non-technical users, improving processes and working in production environments where reliability matters. I’m currently looking for a LIA internship in the Gothenburg region from 25 January to 11 June 2027, where I can continue developing within backend, cloud or DevOps while contributing my previous professional IT experience to the team.",

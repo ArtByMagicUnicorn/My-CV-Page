@@ -1,6 +1,7 @@
 ﻿@using Ana_CV_page.Models
 @using System.Text.Encodings.Web
 @using System.Text.RegularExpressions
+@inject Ana_CV_page.Services.LanguageService LanguageService
 
 @if (Data.IsVisible)
 {
@@ -19,7 +20,7 @@
 
             <div class="beyond__text">
 
-                @FormatText(Data.Text.English)
+                @FormatText(LanguageService.GetText(Data.Text))
 
                 <div class="beyond__values">
                     <span>Creative soul</span>

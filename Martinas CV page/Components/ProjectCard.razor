@@ -1,15 +1,16 @@
 ﻿@using Ana_CV_page.Models
+@inject Ana_CV_page.Services.LanguageService LanguageService
 
 <article class="project-card">
     <h3>@Project.Title</h3>
 
-    <p>@Project.Description.English</p>
+    <p>@LanguageService.GetText(Project.Description)</p>
 
-    @if (!string.IsNullOrWhiteSpace(Project.Contribution.English))
+    @if (!string.IsNullOrWhiteSpace(LanguageService.GetText(Project.Contribution)))
     {
         <div class="project-card__contribution">
             <strong>My contribution</strong>
-            <p>@Project.Contribution.English</p>
+            <p>@LanguageService.GetText(Project.Contribution)</p>
         </div>
     }
 

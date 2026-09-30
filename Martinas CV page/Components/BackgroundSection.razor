@@ -1,4 +1,5 @@
 ﻿@using Ana_CV_page.Models
+@inject Ana_CV_page.Services.LanguageService LanguageService
 
 <section class="background-section">
 
@@ -18,16 +19,16 @@
                         @education.StartYear — @education.EndYear
                     </span>
 
-                    <h3>@education.Program.English</h3>
+                    <h3>@LanguageService.GetText(education.Program)</h3>
 
                     <p>
                         @education.School
                     </p>
 
-                    @if (!string.IsNullOrWhiteSpace(education.Description.English))
+                    @if (!string.IsNullOrWhiteSpace(LanguageService.GetText(education.Description)))
                     {
                         <p class="background-item__description">
-                            @education.Description.English
+                            @LanguageService.GetText(education.Description)
                         </p>
                     }
 
@@ -50,10 +51,10 @@
             {
                 <article class="background-item language-item">
 
-                    <h3>@language.Name.English</h3>
+                    <h3>@LanguageService.GetText(language.Name)</h3>
 
                     <p>
-                        @language.Proficiency.English
+                        @LanguageService.GetText(language.Proficiency)
                     </p>
 
                 </article>

@@ -1,4 +1,5 @@
 ﻿@using Ana_CV_page.Models
+@inject Ana_CV_page.Services.LanguageService LanguageService
 
 <article class="experience-card">
 
@@ -18,7 +19,7 @@
 
         <div class="experience-card__header">
             <div>
-                <h3>@Experience.JobTitle.English</h3>
+                <h3>@LanguageService.GetText(Experience.JobTitle)</h3>
 
                 <p class="experience-card__company">
                     @Experience.Company
@@ -37,10 +38,10 @@
         {
             <div class="experience-card__details">
 
-                @if (!string.IsNullOrWhiteSpace(Experience.Description.English))
+                @if (!string.IsNullOrWhiteSpace(LanguageService.GetText(Experience.Description)))
                 {
                     <p class="experience-card__description">
-                        @Experience.Description.English
+                        @LanguageService.GetText(Experience.Description)
                     </p>
                 }
 
@@ -50,8 +51,8 @@
                         @foreach (var achievement in Experience.Achievements)
                         {
                             <div class="experience-card__achievement">
-                                <strong>@achievement.Title.English</strong>
-                                <span>@achievement.Description.English</span>
+                                <strong>@LanguageService.GetText(achievement.Title)</strong>
+                                <span>@LanguageService.GetText(achievement.Description)</span>
                             </div>
                         }
                     </div>
@@ -62,7 +63,7 @@
                     <div class="experience-card__highlights">
                         @foreach (var highlight in Experience.Highlights)
                         {
-                            <span>@highlight.English</span>
+                            <span>@LanguageService.GetText(highlight)</span>
                         }
                     </div>
                 }

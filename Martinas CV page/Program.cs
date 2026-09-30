@@ -18,6 +18,7 @@ namespace Ana_CV_page
             });
 
             builder.Services.AddScoped<CvDataService>();
+            builder.Services.AddScoped<LanguageService>();
 
             await builder.Build().RunAsync();
         }

@@ -71,6 +71,35 @@
             transform: scaleX(1);
         }
 
+.topnav__language {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-left: 0.25rem;
+    color: var(--text-muted);
+}
+
+    .topnav__language button {
+        padding: 0;
+        border: 0;
+        background: transparent;
+        color: var(--text-muted);
+        font: inherit;
+        font-size: 0.8rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: color 160ms ease;
+    }
+
+        .topnav__language button:hover {
+            color: var(--accent);
+        }
+
+        .topnav__language button.active {
+            color: var(--accent);
+            font-weight: 700;
+        }
+
 .topnav__toggle {
     display: none;
 }
@@ -127,5 +156,9 @@
 
     .topnav__links a {
         width: 100%;
+    }
+
+    .topnav__language {
+        margin-left: 0;
     }
 }
