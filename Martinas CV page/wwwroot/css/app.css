@@ -52,6 +52,23 @@ main {
     padding: 7rem 2rem;
 }
 
+#experience {
+    position: relative;
+    isolation: isolate;
+}
+
+    #experience::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 100vw;
+        transform: translateX(-50%);
+        background: #f1eff4;
+    }
+
 .section-heading {
     margin-bottom: 3rem;
 }
