@@ -1,9 +1,23 @@
 /* CSS for SkillSection component */
 .skills-section {
+    position: relative;
+    isolation: isolate;
     max-width: var(--content-width);
     margin: 0 auto;
     padding: 7rem 2rem;
 }
+
+    .skills-section::before {
+        content: "";
+        position: absolute;
+        z-index: -1;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 100vw;
+        transform: translateX(-50%);
+        background: #f1eff4;
+    }
 
 .skills-section__heading {
     display: grid;
