@@ -8,11 +8,11 @@
     <section id="beyond" class="beyond">
 
         <div class="beyond__header">
-            <p class="eyebrow">Beyond the clouds</p>
+            <p class="eyebrow">@LanguageService.BeyondTheClouds</p>
 
             <h2>
-                There's more to me than
-                <span>clouds and coding.</span>
+                @LanguageService.MoreToMeThan
+                <span>@LanguageService.CloudsAndCoding</span>
             </h2>
         </div>
 
@@ -23,10 +23,10 @@
                 @FormatText(LanguageService.GetText(Data.Text))
 
                 <div class="beyond__values">
-                    <span>Creative soul</span>
-                    <span>Curious mind</span>
-                    <span>People matter</span>
-                    <span>Always exploring</span>
+                    <span>@LanguageService.CreativeSoul</span>
+                    <span>@LanguageService.CuriousMind</span>
+                    <span>@LanguageService.PeopleMatter</span>
+                    <span>@LanguageService.AlwaysExploring</span>
                 </div>
 
             </div>
@@ -36,13 +36,13 @@
                 @if (!string.IsNullOrWhiteSpace(Data.ImageUrl))
                 {
                     <img src="@Data.ImageUrl"
-                    alt="Martina outside of work"
+                         alt="@LanguageService.MartinaOutsideOfWork"
                     class="beyond__image" />
                 }
                 else
                 {
                     <div class="beyond__image-placeholder">
-                        <span>Personal photo</span>
+                        <span>@LanguageService.PersonalPhoto</span>
                     </div>
                 }
 

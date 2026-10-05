@@ -7,7 +7,7 @@
         @Experience.StartDate.ToString("yyyy")
         <span>–</span>
         @(Experience.IsCurrent
-            ? "Present"
+            ? LanguageService.Present
             : Experience.EndDate?.ToString("yyyy"))
     </div>
 
@@ -76,7 +76,7 @@
                 @onclick="ToggleExpanded"
                 aria-expanded="@isExpanded">
 
-            @(isExpanded ? "Show less" : "Show more")
+            @(isExpanded ? LanguageService.ShowLess : LanguageService.ShowMore)
 
             <span class="experience-card__arrow @(isExpanded ? "expanded" : "")">
                 ↓

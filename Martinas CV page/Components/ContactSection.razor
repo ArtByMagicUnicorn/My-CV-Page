@@ -1,21 +1,20 @@
 ﻿@using Ana_CV_page.Models
+@inject Ana_CV_page.Services.LanguageService LanguageService
 
 <section id="contact" class="contact">
 
     <div class="contact__inner">
 
         <p class="contact__eyebrow">
-            Get in touch
+            @LanguageService.GetInTouch
         </p>
 
         <h2>
-            Let's connect<span>.</span>
+            @LanguageService.LetsConnect
         </h2>
 
         <p class="contact__intro">
-            Interested in cloud development, 
-            backend systems and building practical solutions?
-            Let's talk.
+            @LanguageService.ContactIntroduction
         </p>
 
         <div class="contact__actions">
@@ -25,7 +24,7 @@
                 <a class="contact__button contact__button--primary"
                    href="mailto:@Profile.Email">
 
-                    Email me
+                    @LanguageService.EmailMe
                     <span>→</span>
 
                 </a>
@@ -47,7 +46,7 @@
             <a class="contact__button contact__button--secondary"
                href="#top">
 
-                Back to top
+                @LanguageService.BackToTop
                 <span>↑</span>
 
             </a>
@@ -68,7 +67,7 @@
                     </strong>
 
                     <span>
-                        @Profile.ProfessionalTitle
+                        @LanguageService.GetText(Profile.ProfessionalTitle)
                     </span>
                 </div>
 

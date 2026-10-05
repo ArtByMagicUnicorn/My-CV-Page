@@ -8,7 +8,7 @@
         {
             <div class="hero__status">
                 <span class="hero__status-dot"></span>
-                Open to opportunities
+                @LanguageService.OpenToOpportunities
             </div>
         }
 
@@ -30,18 +30,18 @@
         </p>
 
         <div class="hero__meta">
-            <span>📍 @Profile.Location</span>
+            <span>📍 @LanguageService.GetText(Profile.Location)</span>
 
-            @if (!string.IsNullOrWhiteSpace(Profile.PreferredWorkMode))
+            @if (!string.IsNullOrWhiteSpace(LanguageService.GetText(Profile.PreferredWorkMode)))
             {
-                <span>◦ @Profile.PreferredWorkMode</span>
+                <span>◦ @LanguageService.GetText(Profile.PreferredWorkMode)</span>
             }
         </div>
 
         <div class="hero__actions">
             <a class="button button--primary"
                href="#experience">
-                View experience
+                @LanguageService.ViewExperience
             </a>
 
             @if (!string.IsNullOrWhiteSpace(Profile.LinkedInUrl))
@@ -63,8 +63,8 @@
         </div>
 
         <div class="hero__floating-card">
-            <span>Focus</span>
-            <strong>Cloud × Development</strong>
+            <span>@LanguageService.Focus</span>
+            <strong>@LanguageService.CloudDevelopment</strong>
         </div>
     </div>
 </section>

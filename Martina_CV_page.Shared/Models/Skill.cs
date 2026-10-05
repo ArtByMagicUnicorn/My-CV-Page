@@ -2,7 +2,7 @@
 
 public class Skill
 {
-    public string Name { get; set; } = string.Empty;
+    public LocalizedText Name { get; set; } = new();
 
     public LocalizedText Category { get; set; } = new();
 

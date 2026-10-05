@@ -10,7 +10,7 @@ public class Profile
 
     public LocalizedText Summary { get; set; } = new();
 
-    public string Location { get; set; } = string.Empty;
+    public LocalizedText Location { get; set; } = new();
 
     public string Email { get; set; } = string.Empty;
 
@@ -18,5 +18,5 @@ public class Profile
 
     public bool OpenToWork { get; set; }
 
-    public string? PreferredWorkMode { get; set; }
+    public LocalizedText PreferredWorkMode { get; set; } = new();
 }

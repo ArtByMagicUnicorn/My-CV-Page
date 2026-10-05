@@ -9,7 +9,7 @@
     @if (!string.IsNullOrWhiteSpace(LanguageService.GetText(Project.Contribution)))
     {
         <div class="project-card__contribution">
-            <strong>My contribution</strong>
+            <strong>@LanguageService.MyContribution</strong>
             <p>@LanguageService.GetText(Project.Contribution)</p>
         </div>
     }
@@ -34,7 +34,7 @@
                    href="@Project.LiveUrl"
                    target="_blank"
                    rel="noopener noreferrer">
-                    View live →
+                    @LanguageService.ViewLive →
                 </a>
             }
 
@@ -44,7 +44,7 @@
                    href="@Project.GitHubUrl"
                    target="_blank"
                    rel="noopener noreferrer">
-                    View on GitHub →
+                    @LanguageService.ViewOnGitHub →
                 </a>
             }
         </div>

@@ -13,7 +13,7 @@
 
         <button class="topnav__toggle"
                 type="button"
-                aria-label="Toggle navigation"
+                aria-label="@LanguageService.ToggleNavigation"
                 aria-expanded="@_menuOpen"
                 @onclick="ToggleMenu">
             <span></span>
@@ -22,13 +22,13 @@
         </button>
 
         <div class="topnav__links @(_menuOpen ? "topnav__links--open" : "")">
-            <a href="#top" @onclick="CloseMenu">About</a>
-            <a href="#background" @onclick="CloseMenu">Education</a>
-            <a href="#skills" @onclick="CloseMenu">Skills</a>
-            <a href="#projects" @onclick="CloseMenu">Projects</a>
-            <a href="#experience" @onclick="CloseMenu">Experience</a>
-            <a href="#beyond" @onclick="CloseMenu">Beyond the clouds</a>
-            <a href="#contact" @onclick="CloseMenu">Contact</a>
+            <a href="#top" @onclick="CloseMenu">@LanguageService.About</a>
+            <a href="#background" @onclick="CloseMenu">@LanguageService.Education</a>
+            <a href="#skills" @onclick="CloseMenu">@LanguageService.Skills</a>
+            <a href="#projects" @onclick="CloseMenu">@LanguageService.Projects</a>
+            <a href="#experience" @onclick="CloseMenu">@LanguageService.Experience</a>
+            <a href="#beyond" @onclick="CloseMenu">@LanguageService.BeyondTheClouds</a>
+            <a href="#contact" @onclick="CloseMenu">@LanguageService.Contact</a>
             <div class="topnav__language">
                 <button type="button"
                         class="@(LanguageService.CurrentLanguage == "en" ? "active" : "")"

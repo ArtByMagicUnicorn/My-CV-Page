@@ -4,23 +4,29 @@
         "lastName": "Halldin",
         "professionalTitle": {
             "english": "Cloud Developer Student | C# · .NET · Azure · Backend Development | 10+ Years in IT Operations",
-            "swedish": "TEST SVENSKA"
+            "swedish": "Cloud Developer-student | C# · .NET · Azure · Backend-utveckling | 10+ år inom IT-support"
         },
         "summary": {
             "english": "I’m a Cloud Developer student at YH Campus Mölndal with more than 10 years of professional experience in IT operations and technical support. I’m currently transitioning into software and cloud development, with a focus on C#, .NET, ASP.NET Core, Azure, backend development, Docker and CI/CD. During my studies, I’ve developed cloud-based applications using technologies including Azure Functions, Blob Storage, Entra ID, Entity Framework, GitHub Actions and Docker. I particularly enjoy the intersection between software development, cloud infrastructure, security and problem-solving. My previous IT experience has given me more than technical troubleshooting skills. I’m used to taking responsibility, communicating with both technical and non-technical users, improving processes and working in production environments where reliability matters. I’m currently looking for a LIA internship in the Gothenburg region from 25 January to 11 June 2027, where I can continue developing within backend, cloud or DevOps while contributing my previous professional IT experience to the team.",
             "swedish": "Cloud Developer-student med bakgrund som samordnare inom Helpdesk, där jag utvecklat en stark förmåga inom teknisk problemlösning och teamkoordinering. Jag trivs i gränslandet mellan teknik och användare och fokuserar nu på att bygga robusta molnlösningar i Azure med .NET och Docker."
         },
-        "location": "Göteborg and close-by areas",
+        "Location": {
+            "English": "Gothenburg and surrounding areas",
+            "Swedish": "Göteborg med omnejd"
+        },
         "email": "martina.halldin@gmail.com",
         "linkedInUrl": "https://www.linkedin.com/in/martina-halldin-0ab056114/",
         "openToWork": true,
-        "preferredWorkMode": "On-site, Hybrid or Remote"
+        "PreferredWorkMode": {
+            "English": "On-site, hybrid or remote",
+            "Swedish": "På plats, hybrid eller distans"
+        }
     },
     "experiences": [
         {
             "jobTitle": {
                 "english": "Helpdesk support technician / Coordinator - IT",
-                "swedish": ""
+                "swedish": "Helpdesktekniker / Samordnare - IT"
             },
             "company": "Mölndals stad",
             "location": "Mölndal",
@@ -29,82 +35,82 @@
             "isCurrent": true,
             "description": {
                 "english": "Technical support and Helpdesk coordination in a large municipal IT environment, with responsibilities spanning incident handling, user administration, Identity & Access Management and operational support.",
-                "swedish": ""
+                "swedish": "Teknisk support och helpdesksamordning i en stor kommunal IT-miljö, med ansvar som sträcker sig från incidenthantering till användaradministration, identitet- och åtkomsthantering samt operativ support."
             },
             "achievements": [
                 {
                     "title": {
                         "english": "Annual savings",
-                        "swedish": ""
+                        "swedish": "Årliga kostnadsbesparingar"
                     },
                     "description": {
                         "english": "Identified unused telecommunications subscriptions through systematic analysis, contributing to approximately SEK 500,000 in recurring annual cost savings.",
-                        "swedish": ""
+                        "swedish": "Identifierade oanvända telekommunikationsprenumerationer genom systematisk analys, vilket bidrog till ungefär 500 000 kr i årliga kostnadsbesparingar."
                     }
                 },
                 {
                     "title": {
                         "english": "Shorter lead time",
-                        "swedish": ""
+                        "swedish": "Kortare ledtid"
                     },
                     "description": {
                         "english": "Initiated process improvements in account administration, reducing average processing time from approximately 7 days to 3 days.",
-                        "swedish": ""
+                        "swedish": "Initierade processförbättringar inom kontoadministration, vilket minskade genomsnittlig behandlingstid från ungefär 7 dagar till 3 dagar."
                     }
                 },
                 {
                     "title": {
                         "english": "Service-level improvement",
-                        "swedish": ""
+                        "swedish": "Tjänstekvalitetsförbättring"
                     },
                     "description": {
                         "english": "Contributed to developing and optimizing Helpdesk workflows to create more efficient and consistent case handling.",
-                        "swedish": ""
+                        "swedish": "Bidragit till utveckling och optimering av Helpdesk-arbetsflöden för att skapa mer effektiv och konsekvent ärendehantering."
                     }
                 },
                 {
                     "title": {
                         "english": "Helpdesk coordination",
-                        "swedish": ""
+                        "swedish": "Helpdesksamordning"
                     },
                     "description": {
                         "english": "Coordinated daily Helpdesk operations during 2024–2025, including case prioritization and operational support for team members.",
-                        "swedish": ""
+                        "swedish": "Samordnade dagliga Helpdesk-operationer under 2024–2025, inklusive ärendeprioritering och operativ support för teammedlemmar."
                     }
                 },
                 {
                     "title": {
                         "english": "Identity & Access Management",
-                        "swedish": ""
+                        "swedish": "Identitet och åtkomsthantering"
                     },
                     "description": {
                         "english": "Managed permissions and consultant accounts in a large municipal IT environment, building extensive practical experience in identity, access and user administration.",
-                        "swedish": ""
+                        "swedish": "Hanterade behörigheter och konsultkonton i en stor kommunal IT-miljö, vilket gett omfattande praktisk erfarenhet av identitet, åtkomst och användaradministration."
                     }
                 },
                 {
                     "title": {
                         "english": "Technical support & communication",
-                        "swedish": ""
+                        "swedish": "Teknisk support och kommunikation"
                     },
                     "description": {
                         "english": "Resolved technical incidents across a diverse IT environment while adapting communication to users with widely varying levels of technical expertise.",
-                        "swedish": ""
+                        "swedish": "Löste tekniska incidenter i en mångfacetterad IT-miljö medan kommunikationen anpassades till användare med mycket olika nivåer av teknisk kompetens."
                     }
                 }
             ],
             "highlights": [
                 {
                     "english": "Communication",
-                    "swedish": ""
+                    "swedish": "Kommunikation"
                 },
                 {
                     "english": "Adaptability",
-                    "swedish": ""
+                    "swedish": "Anpassningsförmåga"
                 },
                 {
                     "english": "Analytical thinking",
-                    "swedish": ""
+                    "swedish": "Analytiskt tänkande"
                 }
             ],
             "sortOrder": 1
@@ -112,7 +118,7 @@
         {
             "jobTitle": {
                 "english": "Switchboard operator",
-                "swedish": ""
+                "swedish": "Växeltelefonist"
             },
             "company": "VGR Regionservice",
             "location": "Göteborg",
@@ -121,20 +127,20 @@
             "isCurrent": false,
             "description": {
                 "english": "Handled high-volume communication and time-critical medical alarms for hospital operations, developing strong skills in communication, prioritization and working under pressure.",
-                "swedish": ""
+                "swedish": "Hanterade stora volymer av telefonsamtal och tidskänsliga medicinska larm för sjukhus, vilket utvecklade starka färdigheter inom kommunikation, prioritering och arbete under tryck."
             },
             "highlights": [
                 {
                     "english": "Calm under pressure",
-                    "swedish": ""
+                    "swedish": "Lugn under högt tryck"
                 },
                 {
                     "english": "Professional communication",
-                    "swedish": ""
+                    "swedish": "Professionell kommunikation"
                 },
                 {
                     "english": "Prioritization",
-                    "swedish": ""
+                    "swedish": "Prioritering"
                 }
             ],
             "sortOrder": 2
@@ -142,7 +148,7 @@
         {
             "jobTitle": {
                 "english": "Care Assistant",
-                "swedish": ""
+                "swedish": "Vårdbiträde (outbildat)"
             },
             "company": "Skövde kommun",
             "location": "Skövde",
@@ -151,16 +157,16 @@
             "isCurrent": false,
             "description": {
                 "english": "Provided home care and practical support to elderly and care-dependent individuals, including household tasks, medication distribution and regular welfare checks. Worked independently in clients’ homes while following established care routines and adapting support to individual needs. The role required reliability, empathy and a strong sense of responsibility.",
-                "swedish": ""
+                "swedish": "Levererade hemtjänst och praktisk support till äldre och vårdberoende individer, inklusive hushållsarbete, läkemedelsspridning och regelbundna välbefinnandekontroller. Arbetade självständigt i klients hem medan man följde etablerade vårdrutiner och anpassade stödet efter individuella behov. Rollen krävde pålitlighet, empati och ett starkt ansvarssinne."
             },
             "highlights": [
                 {
                     "english": "Reliability",
-                    "swedish": ""
+                    "swedish": "Pålitlighet"
                 },
                 {
                     "english": "Empathy",
-                    "swedish": ""
+                    "swedish": "Empati"
                 }
             ],
             "sortOrder": 3
@@ -171,12 +177,12 @@
             "title": "Ana CV – Serverless CV Management Platform",
             "description": {
                 "english": "Designed and developed a full-stack CV platform for a real user, combining a public Blazor WebAssembly frontend with a protected administration interface and serverless Azure Functions backend.",
-                "swedish": ""
+                "swedish": "Designat och utvecklat en full-stack CV-plattform för en riktig användare, kombinerat ett offentligt Blazor WebAssembly-gränssnitt med ett skyddat administrationsgränssnitt och en serverless Azure Functions-backend."
             },
             "contribution": {
                 "english": "Implemented Entra ID authentication and role-based authorization, persistent CV and media management using Azure Blob Storage, and automated CI/CD with GitHub Actions. Deployed the application to Azure Static Web Apps with production configuration and secure environment settings.",
-                "swedish": ""
-            },  
+                "swedish": "Implementerat Entra ID-autentisering och rollbaserad authorization, persistent CV- och mediahantering med Azure Blob Storage samt automatiserad CI/CD med GitHub Actions. Distribuerat applikationen till Azure Static Web Apps med produktionskonfiguration och säkra miljöinställningar."
+            },
             "technologies": [
                 "C#",
                 ".NET",
@@ -196,11 +202,11 @@
             "title": "Viral Panic",
             "description": {
                 "english": "Developed a cloud-based application designed to handle sudden increases in traffic, with a focus on scalability, infrastructure and deployment in Azure.",
-                "swedish": ""
+                "swedish": "Utvecklat en molnbaserad applikation designad för att hantera plötsliga ökningar i trafik, med fokus på skalbarhet, infrastruktur och distribution i Azure. "
             },
             "contribution": {
                 "english": "Worked with horizontal scaling, load balancing and load testing to evaluate how the application behaved under increased traffic. Explored infrastructure choices and their impact on performance, scalability and cost.",
-                "swedish": ""
+                "swedish": "Arbetat med horisontell skalning, lastbalansering och lasttestning för att utvärdera hur applikationen betedde sig under ökad trafik. Utforskat infrastrukturval och deras påverkan på prestanda, skalbarhet och kostnad."
             },
             "technologies": [
                 "Azure",
@@ -218,11 +224,11 @@
             "title": "The Snaxers",
             "description": {
                 "english": "Developed a cloud-based e-commerce application as part of a team project, with a focus on backend functionality, security and cloud integration.",
-                "swedish": ""
+                "swedish": "Utvecklat en molnbaserad e-handelsapplikation som en del av ett teamprojekt, med fokus på backend-funktionalitet, säkerhet och molnintegration."
             },
             "contribution": {
-                "english": "Implemented CRUD functionality, JWT-based API authentication, cookie handling, CSRF protection and Azure Blob Storage integration. Contributed to the solution through containerization, Azure deployment and CI/CD",
-                "swedish": ""
+                "english": "Implemented CRUD functionality, JWT-based API authentication, cookie handling, CSRF protection and Azure Blob Storage integration. Contributed to the solution through containerization, Azure deployment and CI/CD.",
+                "swedish": "Implementerat CRUD-funktionality, JWT-baserad API-autentisering, cookie-hantering, CSRF-skydd och Azure Blob Storage-integration. Bidragit till lösningen genom containerisering, Azure-distribution och CI/CD."
             },
             "technologies": [
                 "C#",
@@ -242,28 +248,28 @@
     "beyondTheNumbers": {
         "text": {
             "english": "Outside of tech, I’m happiest when life has a little colour in it. I love drawing and painting, training, board games, spending time with friends and family, and trying things I’ve never done before.\n\nI’m curious by nature and still have a bit of a child’s sense of wonder — which may explain the unicorn collection. I love driving, dream of seeing the world from a hot-air balloon, and will happily try something new at least once. Unless it involves bungee jumping. Some boundaries are perfectly healthy.\n\nThe people around me mean a lot to me, and I’m lucky to be an aunt, bonus aunt and godmother. I like to laugh, create, learn and explore — but I also know when it’s time to put the unicorns aside and be the responsible adult in the room.",
-            "swedish": ""
+            "swedish": "Utanför teknikvärlden är jag som mest lycklig när livet har lite färg. Jag älskar att rita och måla, träna, brädspel, spendera tid med vänner och familj, och att prova på saker jag aldrig gjort förut.\n\nJag är nyfiken av naturen och har fortfarande kvar en del av ett barns känsla av förundran — vilket kan förklara min enhörningssamling. Jag älskar att köra bil, drömmer om att se världen från en luftballong, och vill alltid testa på något nytt minst en gång. Om det inte handlar om bungeejumping. Vissa gränser måste man få ha!.\n\nDe människor som finns runt mig betyder mycket för mig, och jag har den stora lyckan att vara en moster, bonusmoster och gudmor. Jag gillar att skratta, skapa, lära och utforska — men jag vet också när det är dags att lägga enhörningarna åt sidan och vara den ansvarsfulla vuxne i rummet."
         },
         "imageUrl": "/images/beyond-martina.png",
         "isVisible": true
     },
     "education": [
         {
-            "school": "YH Campus Mölndal / YRGO",
+            "school": "YH Campus Mölndal",
             "program": {
                 "english": "Cloud Developer",
-                "swedish": "Molndal / YRGO"
+                "swedish": "Cloud Developer"
             },
             "startYear": 2025,
             "endYear": 2027,
             "description": {
                 "english": "Two-year Higher Vocational Education programme focused on cloud development and modern backend technologies. The programme includes C#, .NET, ASP.NET Core, Azure, Docker and CI/CD, with a strong emphasis on hands-on projects and practical development.",
-                "swedish": ""
+                "swedish": "Tvåårig yrkesutbildning med fokus på molnutveckling och modern backend-teknologi. Programmet omfattar C#, .NET, ASP.NET Core, Azure, Docker och CI/CD, med ett starkt fokus på praktiska projekt och utveckling."
             },
             "sortOrder": 1
         },
         {
-            "school": "University of Skövde",
+            "school": "Högskolan i Skövde",
             "program": {
                 "english": "Industrial Economics",
                 "swedish": "Industriell ekonomi"
@@ -272,14 +278,17 @@
             "endYear": 2007,
             "description": {
                 "english": "Studies in Logistics, Supply Chain Management, Economics, Statistics, Project management and Conflict Resolution",
-                "swedish": ""
+                "swedish": "Studier inom logistik, materialplanering, ekonomi, statistik, projektledning och konflikthantering"
             },
             "sortOrder": 2
         }
     ],
     "skills": [
         {
-            "name": "C#",
+            "name": {
+                "english": "C#",
+                "swedish": "C#"
+            },
             "category": {
                 "english": "Development",
                 "swedish": "Utveckling"
@@ -287,7 +296,10 @@
             "sortOrder": 1
         },
         {
-            "name": ".NET",
+            "name": {
+                "english": ".NET",
+                "swedish": ".NET"
+            },
             "category": {
                 "english": "Development",
                 "swedish": "Utveckling"
@@ -295,7 +307,10 @@
             "sortOrder": 2
         },
         {
-            "name": "ASP.NET Core",
+            "name": {
+                "english": "ASP.NET Core",
+                "swedish": "ASP.NET Core"
+            },
             "category": {
                 "english": "Development",
                 "swedish": "Utveckling"
@@ -303,7 +318,10 @@
             "sortOrder": 3
         },
         {
-            "name": "Blazor",
+            "name": {
+                "english": "Blazor",
+                "swedish": "Blazor"
+            },
             "category": {
                 "english": "Development",
                 "swedish": "Utveckling"
@@ -311,7 +329,10 @@
             "sortOrder": 4
         },
         {
-            "name": "Entity Framework",
+            "name": {
+                "english": "Entity Framework",
+                "swedish": "Entity Framework"
+            },
             "category": {
                 "english": "Development",
                 "swedish": "Utveckling"
@@ -319,7 +340,10 @@
             "sortOrder": 5
         },
         {
-            "name": "Azure",
+            "name": {
+                "english": "Azure",
+                "swedish": "Azure"
+            },
             "category": {
                 "english": "Cloud & DevOps",
                 "swedish": "Moln & DevOps"
@@ -327,7 +351,10 @@
             "sortOrder": 1
         },
         {
-            "name": "GitHub Actions",
+            "name": {
+                "english": "GitHub Actions",
+                "swedish": "GitHub Actions"
+            },
             "category": {
                 "english": "Cloud & DevOps",
                 "swedish": "Moln & DevOps"
@@ -335,7 +362,10 @@
             "sortOrder": 2
         },
         {
-            "name": "Docker",
+            "name": {
+                "english": "Docker",
+                "swedish": "Docker"
+            },
             "category": {
                 "english": "Cloud & DevOps",
                 "swedish": "Moln & DevOps"
@@ -343,7 +373,10 @@
             "sortOrder": 3
         },
         {
-            "name": "Git",
+            "name": {
+                "english": "Git",
+                "swedish": "Git"
+            },
             "category": {
                 "english": "Cloud & DevOps",
                 "swedish": "Moln & DevOps"
@@ -351,7 +384,10 @@
             "sortOrder": 4
         },
         {
-            "name": "Technical Problem Solving",
+            "name": {
+                "english": "Technical Problem Solving",
+                "swedish": "Teknisk problemlösning"
+            },
             "category": {
                 "english": "IT Operations & Collaboration",
                 "swedish": "IT Operations & Samordning"
@@ -359,7 +395,10 @@
             "sortOrder": 1
         },
         {
-            "name": "Team Coordination",
+            "name": {
+                "english": "Team Coordination",
+                "swedish": "Teamsamordning"
+            },
             "category": {
                 "english": "IT Operations & Collaboration",
                 "swedish": "IT Operations & Samordning"
@@ -367,7 +406,10 @@
             "sortOrder": 2
         },
         {
-            "name": "Identity & Access Management",
+            "name": {
+                "english": "Identity & Access Management",
+                "swedish": "Identitets- och åtkomsthantering"
+            },
             "category": {
                 "english": "IT Operations & Collaboration",
                 "swedish": "IT Operations & Samordning"
@@ -375,7 +417,10 @@
             "sortOrder": 3
         },
         {
-            "name": "Incident Management",
+            "name": {
+                "english": "Incident Management",
+                "swedish": "Incidenthantering"
+            },
             "category": {
                 "english": "IT Operations & Collaboration",
                 "swedish": "IT Operations & Samordning"
@@ -402,7 +447,7 @@
             },
             "proficiency": {
                 "english": "Fluent in speaking and writing",
-                "swedish": "Flytande i tal och skrivning"
+                "swedish": "Flytande i tal och skrift"
             },
             "sortOrder": 2
         }
